@@ -49,7 +49,7 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       - name: Test
@@ -80,7 +80,7 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       # Same version as GOLANGCI_LINT_VERSION in the Makefile; bump together.
@@ -105,7 +105,7 @@ jobs:
         with:
           ref: ${{ inputs.ref }}
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       # The seed corpora (f.Add and testdata/fuzz) also run with the unit
@@ -134,7 +134,7 @@ jobs:
           ref: ${{ inputs.ref }}
           persist-credentials: false
       # For actionlint, which make runs with go run.
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
       # actionlint (syntax, expressions, shellcheck of the run steps) and
@@ -159,7 +159,7 @@ jobs:
           ref: ${{ inputs.ref }}
           fetch-depth: 0
           persist-credentials: false
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
           # Like the release job: the assets do not depend on a cache.
