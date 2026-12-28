@@ -74,7 +74,7 @@ jobs:
             exit 1
           fi
 
-      - uses: actions/setup-go@v7.0.0
+      - uses: actions/setup-go@v7.1.0
         with:
           go-version-file: go.mod
           # Published binaries are built without a cache another workflow run
