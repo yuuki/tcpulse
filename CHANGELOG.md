@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.9.2](https://github.com/yuuki/tcpulse/compare/v0.9.1...v0.9.2) - 2026-12-28
+
+- ci(deps): bump the github-actions group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/yuuki/tcpulse/pull/70
+- build: require Go 1.27.5 by @yuuki in https://github.com/yuuki/tcpulse/pull/72
+
 ## [v0.9.1](https://github.com/yuuki/tcpulse/compare/v0.9.0...v0.9.1) - 2026-11-15
 - docs: add status badges to the README by @yuuki in https://github.com/yuuki/tcpulse/pull/68
 
